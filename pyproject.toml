@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextmeter"
+version = "0.1.0"
+description = "Know what your repo costs in tokens before you feed it to an AI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Nguyen Dang Khoa" },
+]
+keywords = ["ai", "tokens", "context-window", "cli", "vibe-coding"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/ngdangkhoa-dev/contextmeter"
+
+[project.scripts]
+contextmeter = "contextmeter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["contextmeter*"]
